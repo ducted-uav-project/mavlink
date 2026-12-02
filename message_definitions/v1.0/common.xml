@@ -7750,5 +7750,20 @@
       <field type="int16_t" name="temperature" units="cdegC">Temperature</field>
       <field type="uint16_t" name="humidity" units="c%">Humidity</field>
     </message>
+    <message id="61000" name="UPPER_COMPUTER_DATA">
+      <description>Moving target data received from the upper computer and forwarded by PX4.</description>
+      <field type="uint64_t" name="timestamp" units="us">PX4 timestamp.</field>
+      <field type="float" name="x" units="m">Target relative position in local NED, North positive.</field>
+      <field type="float" name="y" units="m">Target relative position in local NED, East positive.</field>
+      <field type="float" name="z" units="m">Target relative position in local NED, Down positive.</field>
+      <field type="float" name="vx" units="m/s">Target absolute ground velocity in local NED, North component.</field>
+      <field type="float" name="vy" units="m/s">Target absolute ground velocity in local NED, East component.</field>
+      <field type="float" name="vz" units="m/s">Target absolute ground velocity in local NED, Down component.</field>
+      <field type="float" name="relative_vx" units="m/s">Target velocity relative to the UAV in local NED, North component.</field>
+      <field type="float" name="relative_vy" units="m/s">Target velocity relative to the UAV in local NED, East component.</field>
+      <field type="float" name="relative_vz" units="m/s">Target velocity relative to the UAV in local NED, Down component.</field>
+      <field type="uint8_t" name="valid">Relative position validity. 0 invalid, 1 valid.</field>
+      <field type="uint8_t" name="velocity_status">Velocity validity. 0 invalid, 1 relative velocity valid, 2 relative and absolute velocity valid.</field>
+    </message>
   </messages>
 </mavlink>
